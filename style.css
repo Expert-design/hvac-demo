@@ -15,12 +15,15 @@ body {
 }
 
 /* NAVBAR */
+/* NAVBAR - FIXED */
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
   background: var(--blue);
   padding: 15px 20px;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
 .logo {
@@ -32,6 +35,8 @@ body {
   list-style: none;
   display: flex;
   gap: 15px;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 .nav-links a {
@@ -41,8 +46,11 @@ body {
 
 .nav-btn {
   background: var(--orange);
-  padding: 8px 12px;
+  padding: 10px 18px;
   border-radius: 5px;
+  white-space: nowrap;
+  display: inline-block;
+  color: white !important;
 }
 
 /* HERO */
@@ -177,4 +185,32 @@ iframe {
 
 .hero-trust p {
   margin: 5px 0;
+}
+.call-btn {
+  background: #ff6600;
+  color: white !important;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  font-size: 18px;
+  margin: 15px 0;
+}
+
+.call-btn:hover {
+  background: #e65c00;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+nav .get-quote-btn {
+  white-space: nowrap;
+  margin-left: auto;
 }
