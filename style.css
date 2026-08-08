@@ -214,3 +214,32 @@ nav .get-quote-btn {
   white-space: nowrap;
   margin-left: auto;
 }
+/* FORCE FIX - CALL BUTTONS AND NAVBAR */
+a[href^="tel:"] {
+  background: #ff6600 !important;
+  color: white !important;
+  padding: 14px 28px !important;
+  border-radius: 8px !important;
+  text-decoration: none !important;
+  font-weight: bold !important;
+  display: inline-block !important;
+  font-size: 18px !important;
+}
+
+.navbar {
+  flex-wrap: wrap !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+.nav-links {
+  flex-wrap: wrap !important;
+}
+
+.nav-btn {
+  white-space: nowrap !important;
+  display: inline-block !important;
+  overflow: visible !important;
+  position: relative !important;
+  z-index: 10 !important;
+}
